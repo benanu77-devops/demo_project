@@ -32,13 +32,21 @@ stage('Clean Success Stage')
                                     echo 'This is Clean Success Stage'
                         }
             }                      
-            stage('Build & Install Stage')
+            stage('Build Stage')
             {
                         steps
                         {
                                     echo 'This is Build Stage'
                         }
-            }                      
+            }  
+
+            stage('Install Stage')
+            {
+                        steps
+                        {
+                                    echo 'This is Install Stage'
+                        }
+            } 
            
             stage('Build Success')
             {
